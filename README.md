@@ -6,7 +6,7 @@
 
 ## English Version
 
-> **⚠️ Compatibility:** Strictly for **Snapmaker U1 Official Stock Firmware V2.2.0+** (with SSH enabled). If you are running `paxx12` Extended Firmware `<= 2.1.2`, use [SnapmakerU1-PhaseStepping-Mod](https://github.com) instead.
+> **⚠️ Compatibility:** Strictly for **Snapmaker U1 Official Stock Firmware V2.2.0+** (with Root Access / SSH enabled). If you are running `paxx12` Extended Firmware `<= 2.1.2`, use [SnapmakerU1-PhaseStepping-Mod](https://github.com) instead.
 
 ### What this mod does (1-Click Install)
 - **Unlocks Phase Stepping Calibration:** Expands motor calibration range from `205 mm/s` / `395 Hz` to **`300 mm/s` / `750 Hz`**, doubles travel distance (**`200 mm`**), unlocks **100% correction amplitude (`31.75`)**, and runs **4-harmonic / 4-pass (`PER_DIRECTION`)** calibration directly from the touchscreen button.
@@ -14,13 +14,15 @@
 - **Safe & Reversible:** Automatically creates a timestamped backup of your `printer.cfg` (`printer.cfg.bak_YYYYMMDD_HHMMSS`) before applying any changes.
 
 ### Installation (Windows / macOS / Linux)
-1. Enable **SSH** on your Snapmaker U1 touchscreen (*Settings → Developer / SSH*).
+1. Enable **Advanced Mode** and **Root Access (SSH)** on your Snapmaker U1 touchscreen (if not already enabled):
+   - Go to **Maintenance → Advanced Mode** and enable it.
+   - Go to **Maintenance → Root Access (SSH)** and enable it.
 2. Download **`SnapmakerU1-Unlocked-PhaseStepping-Calibration-v1.0.0.zip`** from **[Releases](../../releases)**, extract it, and open the extracted folder.
 3. Run the installer for your system:
    - **Windows:** Double-click **`Installer_Unlocked_PhaseStepping_V2.2.bat`**.
    - **macOS / Linux:** Double-click **`Installer_Unlocked_PhaseStepping_V2.2.command`** (or run `chmod +x Installer_Unlocked_PhaseStepping_V2.2.command && ./Installer_Unlocked_PhaseStepping_V2.2.command` in Terminal).
 4. Enter your printer's IP address and the `root` password (`snapmaker`) **once** *(nothing appears on screen while typing the password, this is normal)*.
-5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Motor Vibration Calibration** (*Phase Stepping*) to execute the full unlocked calibration.
+5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Motor Vibration Calibration** (*Phase Stepping*) to execute the unlocked calibration.
 
 ### Disclaimer
 - Use this mod at your own risk. This software is provided "as is", without warranty of any kind.
@@ -31,7 +33,7 @@
 
 ## Version Française
 
-> **⚠️ Compatibilité :** Uniquement pour le **firmware officiel Snapmaker U1 V2.2.0+** (avec SSH activé). Si vous utilisez le firmware étendu `paxx12 <= 2.1.2`, utilisez [SnapmakerU1-PhaseStepping-Mod](https://github.com).
+> **⚠️ Compatibilité :** Uniquement pour le **firmware officiel Snapmaker U1 V2.2.0+** (avec Accès Root / SSH activé). Si vous utilisez le firmware étendu `paxx12 <= 2.1.2`, utilisez [SnapmakerU1-PhaseStepping-Mod](https://github.com).
 
 ### Ce que fait ce mod (Installation en 1 clic)
 - **Débride la calibration Phase Stepping :** Étend la mesure de `205 mm/s` / `395 Hz` à **`300 mm/s` / `750 Hz`**, double la course (**`200 mm`**), libère **100 % de l'amplitude de correction (`31.75`)** et exécute la calibration sur **4 harmoniques / 4 passes (`PER_DIRECTION`)** directement depuis le bouton de l'écran tactile.
@@ -39,7 +41,9 @@
 - **100 % Sûr & Réversible :** Crée automatiquement une sauvegarde horodatée de votre `printer.cfg` (`printer.cfg.bak_YYYYMMDD_HHMMSS`) avant toute modification.
 
 ### Installation (Windows / macOS / Linux)
-1. Activez le **SSH** sur l'écran tactile de la Snapmaker U1 (*Paramètres → Développeur / SSH*).
+1. Activez le **Mode Avancé** et l'**Accès Root (SSH)** sur l'écran tactile de votre Snapmaker U1 (si ce n'est pas déjà fait) :
+   - Allez dans **Maintenance → Mode avancé** et activez-le.
+   - Allez dans **Maintenance → Accès root (SSH)** et activez-le.
 2. Téléchargez **`SnapmakerU1-Unlocked-PhaseStepping-Calibration-v1.0.0.zip`** dans **[Releases](../../releases)**, décompressez-le et ouvrez le dossier extrait.
 3. Lancez l'installateur correspondant à votre système :
    - **Windows :** Double-cliquez sur **`Installer_Unlocked_PhaseStepping_V2.2.bat`**.
