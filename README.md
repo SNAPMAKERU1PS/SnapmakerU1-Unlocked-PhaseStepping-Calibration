@@ -1,4 +1,4 @@
-# Snapmaker U1 — Unlocked Phase Stepping Calibration (Official Firmware V2.2.0+)
+# Snapmaker U1 — Unlocked Phase Stepping Calibration (Firmware V2.2.0+ Stock & paxx12)
 
 *[Lire en français ci-dessous / Read in French below](#version-française)*
 
@@ -6,7 +6,7 @@
 
 ## English Version
 
-> **⚠️ Compatibility:** Strictly for **Snapmaker U1 Official Stock Firmware V2.2.0+** (with Root Access / SSH enabled). If you are running `paxx12` Extended Firmware `<= 2.1.2`, use [SnapmakerU1-PhaseStepping-Mod](https://github.com) instead.
+> **⚠️ Compatibility:** Compatible with **Snapmaker U1 Official Stock Firmware V2.2.0+** as well as **`paxx12` Extended Firmware builds based on V2.2.0+** (with Root Access / SSH enabled). If you are still running an older `paxx12` build (`<= 2.1.2`), use [SnapmakerU1-PhaseStepping-Mod](https://github.com) instead.
 
 ### What this mod does (1-Click Install)
 - **Unlocks Phase Stepping Calibration:** Expands motor calibration range from `205 mm/s` / `395 Hz` to **`300 mm/s` / `750 Hz`**, doubles travel distance (**`200 mm`**), unlocks **100% correction amplitude (`31.75`)**, and runs **4-harmonic / 4-pass (`PER_DIRECTION`)** calibration directly from the touchscreen button.
@@ -33,7 +33,7 @@
 
 ## Version Française
 
-> **⚠️ Compatibilité :** Uniquement pour le **firmware officiel Snapmaker U1 V2.2.0+** (avec Accès Root / SSH activé). Si vous utilisez le firmware étendu `paxx12 <= 2.1.2`, utilisez [SnapmakerU1-PhaseStepping-Mod](https://github.com).
+> **⚠️ Compatibilité :** Compatible avec le **firmware officiel Snapmaker U1 V2.2.0+** ainsi qu'avec les **versions du firmware étendu `paxx12` basées sur la V2.2.0+** (avec Accès Root / SSH activé). Si vous utilisez encore une ancienne version `paxx12` (`<= 2.1.2`), utilisez [SnapmakerU1-PhaseStepping-Mod](https://github.com).
 
 ### Ce que fait ce mod (Installation en 1 clic)
 - **Débride la calibration Phase Stepping :** Étend la mesure de `205 mm/s` / `395 Hz` à **`300 mm/s` / `750 Hz`**, double la course (**`200 mm`**), libère **100 % de l'amplitude de correction (`31.75`)** et exécute la calibration sur **4 harmoniques / 4 passes (`PER_DIRECTION`)** directement depuis le bouton de l'écran tactile.
