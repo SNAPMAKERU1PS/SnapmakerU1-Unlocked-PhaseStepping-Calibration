@@ -22,7 +22,7 @@
    - **Windows:** Double-click **`Installer_Unlocked_PhaseStepping_V2.2.bat`**.
    - **macOS / Linux:** Double-click **`Installer_Unlocked_PhaseStepping_V2.2.command`** (or run `chmod +x Installer_Unlocked_PhaseStepping_V2.2.command && ./Installer_Unlocked_PhaseStepping_V2.2.command` in Terminal).
 4. Enter your printer's IP address and the `root` password (`snapmaker`) **once** *(nothing appears on screen while typing the password, this is normal)*.
-5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Motor Vibration Calibration** (*Phase Stepping*) to execute the unlocked calibration.
+5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Calibration → Motor Vibration Compensation** (*Phase Stepping*) to execute the unlocked calibration.
 
 ### Disclaimer
 - Use this mod at your own risk. This software is provided "as is", without warranty of any kind.
@@ -49,7 +49,7 @@
    - **Windows :** Double-cliquez sur **`Installer_Unlocked_PhaseStepping_V2.2.bat`**.
    - **macOS / Linux :** Double-cliquez sur **`Installer_Unlocked_PhaseStepping_V2.2.command`** (ou lancez `chmod +x Installer_Unlocked_PhaseStepping_V2.2.command && ./Installer_Unlocked_PhaseStepping_V2.2.command` dans le Terminal).
 4. Saisissez l'adresse IP de votre imprimante et le mot de passe `root` (`snapmaker`) **une seule fois** *(il est normal que rien ne s'affiche à l'écran pendant la frappe du mot de passe)*.
-5. Une fois Klipper redémarré, rendez-vous sur l'écran tactile de la Snapmaker U1 et lancez la **Calibration de vibration des moteurs** (*Phase Stepping*) pour exécuter la calibration débridée.
+5. Une fois Klipper redémarré, rendez-vous sur l'écran tactile de la Snapmaker U1 et allez dans **Calibration → Compensation des vibrations du moteur** (*Phase Stepping*) pour exécuter la calibration débridée.
 
 ### Avertissement
 - Utilisez ce mod à vos propres risques. Ce logiciel est fourni « en l'état », sans aucune garantie.
