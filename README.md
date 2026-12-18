@@ -24,8 +24,14 @@
 4. Enter your printer's IP address and the `root` password (`snapmaker`) **once** *(nothing appears on screen while typing the password, this is normal)*.
 5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Calibration → Motor Vibration Compensation** (*Phase Stepping*) to execute the unlocked calibration.
 
-### Optional Bonus: Add the `RESULTAT_PHASE_STEPPING` Button in Fluidd (Windows)
+### Optional Bonus: Add the `RESULTAT_PHASE_STEPPING` Button in Fluidd (Windows & macOS)
 > **💡 Works even on 100% Stock Firmware V2.2.0+:** You can install this standalone diagnostic button **before or after** installing the unlocked calibration mod above to compare your active calibration points and applied correction percentages (`stepper_x` and `stepper_y`) before vs. after.
+
+1. Download the add-on for your system from the **[Releases](../../releases)** page:
+   - **Windows:** **`Installer_Bouton_Resultat_PhaseStepping.bat`**
+   - **macOS:** **`Installer_Bouton_Resultat_PhaseStepping_Mac.zip`** *(extract it and double-click **`Installer_Bouton_Resultat_PhaseStepping.command`**)*
+2. Enter your printer's IP address and `root` password (`snapmaker`).
+3. Refresh **Fluidd (`F5` / `Cmd+R`)** and click the **`RESULTAT_PHASE_STEPPING`** button to check your active X and Y calibration results in 1 click.
 
 ### Disclaimer
 - Use this mod at your own risk. This software is provided "as is", without warranty of any kind.
@@ -54,8 +60,14 @@
 4. Saisissez l'adresse IP de votre imprimante et le mot de passe `root` (`snapmaker`) **une seule fois** *(il est normal que rien ne s'affiche à l'écran pendant la frappe du mot de passe)*.
 5. Une fois Klipper redémarré, rendez-vous sur l'écran tactile de la Snapmaker U1 et allez dans **Calibration → Compensation des vibrations du moteur** (*Phase Stepping*) pour exécuter la calibration débridée.
 
-### Bonus (Optionnel) : Ajouter le bouton `RESULTAT_PHASE_STEPPING` dans Fluidd (Windows)
+### Bonus (Optionnel) : Ajouter le bouton `RESULTAT_PHASE_STEPPING` dans Fluidd (Windows & macOS)
 > **💡 Fonctionne même sur le firmware V2.2.0+ 100 % d'origine :** Vous pouvez installer ce bouton autonome **avant ou après** le mod de débridage ci-dessus afin de comparer en 1 clic le nombre de points actifs et le pourcentage de correction appliqué sur vos moteurs X et Y avant et après modification.
+
+1. Téléchargez l'add-on correspondant à votre système depuis la page **[Releases](../../releases)** :
+   - **Windows :** **`Installer_Bouton_Resultat_PhaseStepping.bat`**
+   - **macOS :** **`Installer_Bouton_Resultat_PhaseStepping_Mac.zip`** *(décompressez-le puis double-cliquez sur **`Installer_Bouton_Resultat_PhaseStepping.command`**)*
+2. Saisissez l'adresse IP de votre imprimante et votre mot de passe `root` (`snapmaker`).
+3. Actualisez **Fluidd (`F5` / `Cmd+R`)** et cliquez sur le bouton **`RESULTAT_PHASE_STEPPING`** pour vérifier vos résultats de calibration X et Y en 1 clic.
 
 ### Avertissement
 - Utilisez ce mod à vos propres risques. Ce logiciel est fourni « en l'état », sans aucune garantie.
