@@ -24,6 +24,9 @@
 4. Enter your printer's IP address and the `root` password (`snapmaker`) **once** *(nothing appears on screen while typing the password, this is normal)*.
 5. Once Klipper restarts, go to your Snapmaker U1 touchscreen and launch **Calibration → Motor Vibration Compensation** (*Phase Stepping*) to execute the unlocked calibration.
 
+### Optional Bonus: Add the `RESULTAT_PHASE_STEPPING` Button in Fluidd (Windows)
+> **💡 Works even on 100% Stock Firmware V2.2.0+:** You can install this standalone diagnostic button **before or after** installing the unlocked calibration mod above to compare your active calibration points and applied correction percentages (`stepper_x` and `stepper_y`) before vs. after.
+
 ### Disclaimer
 - Use this mod at your own risk. This software is provided "as is", without warranty of any kind.
 - The author cannot be held responsible for any hardware, software, or warranty-related damage resulting from its installation or use.
@@ -50,6 +53,9 @@
    - **macOS / Linux :** Double-cliquez sur **`Installer_Unlocked_PhaseStepping_V2.2.command`** (ou lancez `chmod +x Installer_Unlocked_PhaseStepping_V2.2.command && ./Installer_Unlocked_PhaseStepping_V2.2.command` dans le Terminal).
 4. Saisissez l'adresse IP de votre imprimante et le mot de passe `root` (`snapmaker`) **une seule fois** *(il est normal que rien ne s'affiche à l'écran pendant la frappe du mot de passe)*.
 5. Une fois Klipper redémarré, rendez-vous sur l'écran tactile de la Snapmaker U1 et allez dans **Calibration → Compensation des vibrations du moteur** (*Phase Stepping*) pour exécuter la calibration débridée.
+
+### Bonus (Optionnel) : Ajouter le bouton `RESULTAT_PHASE_STEPPING` dans Fluidd (Windows)
+> **💡 Fonctionne même sur le firmware V2.2.0+ 100 % d'origine :** Vous pouvez installer ce bouton autonome **avant ou après** le mod de débridage ci-dessus afin de comparer en 1 clic le nombre de points actifs et le pourcentage de correction appliqué sur vos moteurs X et Y avant et après modification.
 
 ### Avertissement
 - Utilisez ce mod à vos propres risques. Ce logiciel est fourni « en l'état », sans aucune garantie.
